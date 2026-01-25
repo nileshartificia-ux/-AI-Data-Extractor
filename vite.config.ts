@@ -8,10 +8,10 @@ export default defineConfig(({ mode }) => {
   return {
     plugins: [react()],
 
-    base: '/', // ⚠️ very important for Cloudflare Pages
+    base: '/', // Cloudflare Pages fix
 
     build: {
-      outDir: 'dist',   // Cloudflare Pages serves THIS
+      outDir: 'dist',
       emptyOutDir: true
     },
 
